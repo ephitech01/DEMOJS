@@ -1,9 +1,5 @@
 [
   {
-    "topic": "17. Symbols and Unique Identifiers",
-    "content": "<b>JavaScript: 17. Symbols</b>\n\nSymbol is a primitive type representing a completely unique identifier. Symbols are heavily used as hidden or non-colliding object keys, ensuring properties don't clash during iteration or inheritance.\n\n<b>Example:</b>\n<pre><code class=\"language-javascript\">const id = Symbol('id');\nconst user = { name: 'Alice', [id]: 123 };\nconsole.log(user[id]);\nconsole.log(Object.keys(user)); // Symbol key is hidden</code></pre>\n\n<b>Output:</b>\n<pre><code class=\"language-bash\">123\n[ 'name' ]</code></pre>"
-  },
-  {
     "topic": "18. The typeof operator and its historical quirks",
     "content": "<b>JavaScript: 18. The typeof operator</b>\n\ntypeof returns a string indicating the type of the unevaluated operand. It has a notorious historical bug where typeof null === 'object'. Arrays also return 'object'; use Array.isArray() instead.\n\n<b>Example:</b>\n<pre><code class=\"language-javascript\">console.log(typeof 42);\nconsole.log(typeof null);\nconsole.log(typeof []);\nconsole.log(Array.isArray([]));</code></pre>\n\n<b>Output:</b>\n<pre><code class=\"language-bash\">number\nobject\nobject\ntrue</code></pre>"
   },
