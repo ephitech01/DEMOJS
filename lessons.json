@@ -1,9 +1,5 @@
 [
   {
-    "topic": "19. Explicit Type Casting (String, Number, Boolean)",
-    "content": "<b>JavaScript: 19. Explicit Type Casting</b>\n\nTo explicitly convert data types, use the global constructors String(), Number(), and Boolean(). This is safer and more readable than relying on operators for coercion.\n\n<b>Example:</b>\n<pre><code class=\"language-javascript\">const strNum = \"100.5\";\nconsole.log(Number(strNum));\nconsole.log(String(404));\nconsole.log(Boolean(1));</code></pre>\n\n<b>Output:</b>\n<pre><code class=\"language-bash\">100.5\n\"404\"\ntrue</code></pre>"
-  },
-  {
     "topic": "20. Implicit Type Coercion: How JavaScript guesses types",
     "content": "<b>JavaScript: 20. Implicit Type Coercion</b>\n\nJS automatically coerces types when applying operators to mismatched types. The + operator favors Strings (concatenation), while -, *, and / favor Numbers (math calculations).\n\n<b>Example:</b>\n<pre><code class=\"language-javascript\">console.log('5' + 2);\nconsole.log('5' - 2);\nconsole.log('5' * '2');</code></pre>\n\n<b>Output:</b>\n<pre><code class=\"language-bash\">52\n3\n10</code></pre>"
   },
