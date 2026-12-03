@@ -1,9 +1,5 @@
 [
   {
-    "topic": "20. Implicit Type Coercion: How JavaScript guesses types",
-    "content": "<b>JavaScript: 20. Implicit Type Coercion</b>\n\nJS automatically coerces types when applying operators to mismatched types. The + operator favors Strings (concatenation), while -, *, and / favor Numbers (math calculations).\n\n<b>Example:</b>\n<pre><code class=\"language-javascript\">console.log('5' + 2);\nconsole.log('5' - 2);\nconsole.log('5' * '2');</code></pre>\n\n<b>Output:</b>\n<pre><code class=\"language-bash\">52\n3\n10</code></pre>"
-  },
-  {
     "topic": "21. Arithmetic Operators and Modulo (%)",
     "content": "<b>JavaScript: 21. Arithmetic Operators & Modulo</b>\n\nStandard operators handle math operations, while the modulo operator % returns the remainder of division. Modulo is crucial for determining even/odd numbers or cyclical operations (like wrapping an array index).\n\n<b>Example:</b>\n<pre><code class=\"language-javascript\">console.log(10 % 3); // 10 / 3 = 9, remainder 1\nconst isEven = (num) => num % 2 === 0;\nconsole.log(isEven(4));</code></pre>\n\n<b>Output:</b>\n<pre><code class=\"language-bash\">1\ntrue</code></pre>"
   },
